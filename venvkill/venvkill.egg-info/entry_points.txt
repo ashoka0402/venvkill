@@ -1,0 +1,2 @@
+[console_scripts]
+venvkill = venvkill.cli:app

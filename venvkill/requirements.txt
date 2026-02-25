@@ -1,0 +1,12 @@
+# venvkill requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+typer>=0.9.0
+rich>=13.0.0
+psutil>=5.9.0
+
+# Development / testing (optional)
+pytest>=7.0.0
+build>=1.0.0
+twine>=4.0.0
