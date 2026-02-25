@@ -1,4 +1,4 @@
-# venvkill 🐍💀
+# VENVKILL
 
 > **npkill for Python** — Intelligent Python Environment Cleaner
 
@@ -10,21 +10,21 @@
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔍 **Smart Scanning** — Detects `venv`, `.venv`, `env`, conda, poetry, and pipenv environments
-- 📊 **Metadata Analysis** — Size, Python version, package count, last-used date
-- 🧠 **Scoring Engine** — Ranks environments by deletion priority (size + age + broken status)
-- 🎨 **Rich UI** — Color-coded, sortable, interactive terminal tables
-- 🛡️ **Safe Deletion** — Move to trash first, then confirm permanent delete
-- 📦 **Cache Detection** — pip cache, `__pycache__`, conda cache
-- 📄 **JSON Export** — Export full report for scripting or CI pipelines
-- ⚡ **Auto-Clean** — Batch delete environments unused beyond a threshold
-- 🌐 **Cross-Platform** — Windows, macOS, Linux
+-  **Smart Scanning** — Detects `venv`, `.venv`, `env`, conda, poetry, and pipenv environments
+-  **Metadata Analysis** — Size, Python version, package count, last-used date
+-  **Scoring Engine** — Ranks environments by deletion priority (size + age + broken status)
+-  **Rich UI** — Color-coded, sortable, interactive terminal tables
+-  **Safe Deletion** — Move to trash first, then confirm permanent delete
+-  **Cache Detection** — pip cache, `__pycache__`, conda cache
+-  **JSON Export** — Export full report for scripting or CI pipelines
+-  **Auto-Clean** — Batch delete environments unused beyond a threshold
+-  **Cross-Platform** — Windows, macOS, Linux
 
 ---
 
-## 📦 Installation
+##  Installation
 
 ```bash
 pip install venvkill
@@ -40,7 +40,7 @@ pip install -e .
 
 ---
 
-## 🚀 Usage
+##  Usage
 
 ### Scan for environments
 
@@ -140,7 +140,7 @@ venvkill trash --empty
 
 ---
 
-## 🧠 Scoring Formula
+##  Scoring Formula
 
 Environments are ranked by deletion priority:
 
@@ -156,7 +156,7 @@ score = (size_in_gb × 3) + (days_unused / 30) + (broken × 5)
 
 ---
 
-## 🎨 Color Coding
+##  Color Coding
 
 | Color | Meaning |
 |-------|---------|
@@ -166,7 +166,7 @@ score = (size_in_gb × 3) + (days_unused / 30) + (broken × 5)
 
 ---
 
-## 🛡️ Safe Deletion
+##  Safe Deletion
 
 By default, venvkill **moves environments to a trash folder** (`/tmp/venvkill_trash/`) rather than permanently deleting them. This gives you a safety net.
 
@@ -182,7 +182,7 @@ Use `--force` to skip trash and delete immediately.
 
 ---
 
-## 📄 JSON Export
+##  JSON Export
 
 ```bash
 venvkill scan --json results.json
@@ -210,7 +210,7 @@ Output format:
 
 ---
 
-## 🔧 Development
+##  Development
 
 ```bash
 # Clone and set up
@@ -232,7 +232,7 @@ twine upload dist/*
 
 ---
 
-## 📋 Roadmap
+##  Roadmap
 
 - [ ] GUI version (Textual TUI)
 - [ ] AI-powered recommendation engine
@@ -242,12 +242,12 @@ twine upload dist/*
 
 ---
 
-## 📄 License
+##  License
 
 MIT © [Harshit Singh](https://github.com/harshit)
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 PRs and issues welcome! Please open an issue before submitting large changes.
